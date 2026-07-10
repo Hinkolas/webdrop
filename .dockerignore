@@ -1,0 +1,7 @@
+.git
+.github
+web
+*.md
+LICENSE
+Dockerfile
+.dockerignore

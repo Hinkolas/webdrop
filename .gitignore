@@ -1,0 +1,7 @@
+# Go build artifacts
+/webdrop
+*.test
+coverage.out
+
+# OS
+.DS_Store
